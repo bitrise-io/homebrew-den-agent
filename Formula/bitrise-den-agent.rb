@@ -2,29 +2,29 @@ class BitriseDenAgent < Formula
   desc "CLI for Bitrise DEN agent"
   homepage "https://github.com/bitrise-io/bitrise-den-agent"
   url "https://github.com/bitrise-io/bitrise-den-agent.git",
-    tag:      "v2.72.1",
-    revision: "9893c04ae9a05c4c92fd060f6d315ce94bf32b8f"
+    tag:      "v2.73.1",
+    revision: "008b29553f782025c3c42265d1f36018ff8610c3"
   license ""
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/bitrise-io/bitrise-den-agent/releases/download/v2.72.1/bitrise-den-agent-darwin-arm64.zip"
-      sha256 "34eb2f4ee4b3fcacc081a1d437cef4576e13db500e4c00745ba5dee2a37f49e0"
+      url "https://github.com/bitrise-io/bitrise-den-agent/releases/download/v2.73.1/bitrise-den-agent-darwin-arm64.zip"
+      sha256 "e3032c322075a9f2e9cfe1cbeb0e5a8600aac224c5cb55e5066d60f064291301"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bitrise-io/bitrise-den-agent/releases/download/v2.72.1/bitrise-den-agent-darwin-amd64.zip"
-      sha256 "01b3d8521ca70808ea9228656e91b5f22119595c08af0721dc5fd2f50ca89a02"
+      url "https://github.com/bitrise-io/bitrise-den-agent/releases/download/v2.73.1/bitrise-den-agent-darwin-amd64.zip"
+      sha256 "b15101daa1c8ee21b85f8111b4d81330ddf054de750643998418679f623de3da"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/bitrise-io/bitrise-den-agent/releases/download/v2.72.1/bitrise-den-agent-linux-amd64.zip"
-      sha256 "257ab76933da1b50c6aa90be47737f5c498d4a3dd44a9d7c2c71b983d7c56592"
+      url "https://github.com/bitrise-io/bitrise-den-agent/releases/download/v2.73.1/bitrise-den-agent-linux-amd64.zip"
+      sha256 "948d65b25c226022fedeeb11b1eefd79cd054c90dc451b92c07608c21a28b598"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/bitrise-io/bitrise-den-agent/releases/download/v2.72.1/bitrise-den-agent-linux-arm64.zip"
-      sha256 "79683ab60991332822b5122abec33fbdb816e287cb402b484c7c05e2c709c05c"
+      url "https://github.com/bitrise-io/bitrise-den-agent/releases/download/v2.73.1/bitrise-den-agent-linux-arm64.zip"
+      sha256 "1cd05668794ec88badf3aef51a46544c60e5921194e16dee1040fc9882a26707"
     end
   end
 
